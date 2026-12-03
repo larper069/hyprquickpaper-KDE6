@@ -7,10 +7,8 @@ HyprQuickPaper Launcher adds a convenient Plasma entry point to an existing Hypr
 > **Important:** This repository contains the Plasma launcher widget only. It does not bundle or install Quickshell or the HyprQuickPaper wallpaper picker itself. Install and configure the separate picker first.
 
 ## Preview
-
-```markdown
 ![The preview](screenshot/preview.png)
-```
+
 
 ## Requirements
 
